@@ -1,0 +1,9 @@
+{
+    "Name": "Bulk Museum Donations",
+    "Author": "Spiderbuttons",
+    "Version": "1.0.0",
+    "Description": "Adds a drop box in the museum for donating multiple items at once.",
+    "UniqueID": "Spiderbuttons.BulkMuseumDonations",
+    "EntryDll": "BulkMuseumDonations.dll",
+    "UpdateKeys": []
+}
