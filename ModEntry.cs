@@ -48,7 +48,7 @@ namespace BulkMuseumDonations
                     var buildings = map.GetLayer("Buildings");
                     buildings.Tiles[7, 8].Properties["Action"] = $"{ModManifest.UniqueID}";
                     buildings.Tiles[7, 9].Properties["Action"] = $"{ModManifest.UniqueID}";
-                });
+                }, AssetEditPriority.Late);
             }
         }
 
